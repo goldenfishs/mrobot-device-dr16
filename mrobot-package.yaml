@@ -5,13 +5,17 @@
     "id": "mrobot.device.dr16",
     "name": "MRobot dr16",
     "type": "device",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Migrated MRobot device package",
     "repository": "https://github.com/goldenfishs/mrobot-device-dr16"
   },
   "dependencies": [
     {
       "id": "mrobot.algorithm.user-math",
+      "version": "^0.1.0"
+    },
+    {
+      "id": "mrobot.device.core",
       "version": "^0.1.0"
     }
   ],
