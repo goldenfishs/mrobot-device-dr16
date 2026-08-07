@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/goldenfishs/MCode/main/schemas/package.schema.json",
+  "schema_version": 1,
+  "package": {
+    "id": "mrobot.device.dr16",
+    "name": "MRobot dr16",
+    "type": "device",
+    "version": "0.1.0",
+    "description": "Migrated MRobot device package",
+    "repository": "https://github.com/goldenfishs/mrobot-device-dr16"
+  },
+  "dependencies": [
+    {
+      "id": "mrobot.algorithm.user-math",
+      "version": "^0.1.0"
+    }
+  ],
+  "requires": [
+    "bsp.time",
+    "bsp.uart"
+  ],
+  "provides": [
+    "device.dr16"
+  ],
+  "files": [
+    {
+      "source": "src/dr16.c",
+      "destination": "User/MRobot/packages/mrobot-device-dr16/dr16.c",
+      "policy": "generated"
+    },
+    {
+      "source": "src/dr16.h",
+      "destination": "User/MRobot/packages/mrobot-device-dr16/dr16.h",
+      "policy": "generated"
+    }
+  ]
+}
